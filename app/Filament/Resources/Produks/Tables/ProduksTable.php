@@ -28,6 +28,11 @@ class ProduksTable
                     ->weight('bold')
                     ->sortable()
                     ->searchable(),
+                TextColumn::make('deskripsi')
+                    ->label('Description')
+                    ->wrap()
+                    ->limit(50)
+                    ->toggleable(),
                 TextColumn::make('tipe')
                     ->badge()
                     ->color('primary')

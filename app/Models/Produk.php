@@ -15,6 +15,7 @@ class Produk extends Model
         'jenis',
         'harga',
         'stok',
+        'deskripsi',
         'image',
     ];
     public function pembelian()

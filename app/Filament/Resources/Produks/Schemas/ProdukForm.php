@@ -33,6 +33,11 @@ class ProdukForm
                             ->prefixIcon('heroicon-o-tag')
                             ->placeholder('e.g. Woody, Floral')
                             ->required(),
+                        Textarea::make('deskripsi')
+                            ->label('Story & Notes')
+                            ->placeholder('Describe the fragrance narrative and sensory notes...')
+                            ->rows(3)
+                            ->columnSpanFull(),
                     ]),
 
                 Section::make('Market & Inventory')
